@@ -1,5 +1,3 @@
-![coding-agent](https://socialify.git.ci/AbhinavTheDev/coding-agent/image?description=1&font=Bitter&language=1&owner=1&pattern=Charlie+Brown&theme=Dark)
-
 ### ⭐ About  
 
 - Open-source web app for your coding task.  
